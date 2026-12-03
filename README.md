@@ -2,6 +2,11 @@
 
 Rewrites your rough prompt into a clear, well-structured one before you send it.
 
+This repository holds two plugins:
+
+- **prompt-master**: a Claude Code mod with a one-click button. Works in the Claude Code terminal, the desktop app's Code tab and VS Code.
+- **prompt-master-chat**: a skill for Claude Chat, where buttons can't be added. Ask for Prompt Master with your draft and Claude replies with the rewritten prompt.
+
 ## Use
 
 - **Button:** type a rough draft, then press **✨ Prompt Master** in the row just above the prompt box. The draft is replaced with the rewritten prompt. Edit it or press Enter to send.
@@ -25,3 +30,10 @@ claude plugin install prompt-master --marketplace byau669-ai/prompt-master
 ```
 
 In the Claude desktop app: click + next to the prompt box, then Plugins, Add marketplace with `byau669-ai/prompt-master`, then Add plugin.
+
+## Use in Claude Chat
+
+1. On claude.ai or in the desktop app, open Customize, then Plugins.
+2. Choose Add, then Add marketplace, and enter `byau669-ai/prompt-master`.
+3. Add the **prompt-master-chat** plugin.
+4. In a chat, type `/prompt-master` followed by your rough prompt, or write "Prompt Master this:" and then your draft. Claude replies with the rewritten prompt in a box you can copy. Reply **go** to have Claude answer it straight away.

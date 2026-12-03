@@ -1,5 +1,19 @@
 {
   "name": "prompt-master",
-  "owner": { "name": "byau669-ai" },
-  "plugins": [{ "name": "prompt-master", "source": "./" }]
+  "owner": {
+    "name": "byau669-ai"
+  },
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./",
+      "description": "Claude Code mod: a Prompt Master button above the prompt box that rewrites your draft in one click."
+    },
+    {
+      "name": "prompt-master-chat",
+      "source": "./chat-plugin",
+      "description": "For Claude Chat: a Prompt Master skill that rewrites your rough prompt when you ask."
+    }
+  ],
+  "description": "Prompt Master: rewrite rough prompts into better ones."
 }
